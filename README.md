@@ -1,66 +1,79 @@
 
 <div align="center">
 
-# emiralisevik
+# E M I R
 
-**building things that should've been lighter.**
+`systems • performance • open source`
 
-<img src="https://img.shields.io/badge/rust-000000?style=for-the-badge&logo=rust&logoColor=E57324" />
-<img src="https://img.shields.io/badge/open_source-000000?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
+building software that respects your hardware.
 
-<br />
+<br>
 
-`performance first.` · `less bloat.` · `more control.`
+<img src="https://img.shields.io/badge/Rust-161616?style=for-the-badge&logo=rust&logoColor=DEA584"/>
+<img src="https://img.shields.io/badge/Linux-161616?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Open%20Source-161616?style=for-the-badge&logo=opensourceinitiative&logoColor=white"/>
 
-</div>
+<br>
 
----
-
-### ~/about
-
-i'm emir, a developer interested in building fast,
-lightweight software that actually respects your hardware.
-
-mostly rust. occasionally questionable ideas.
-
-### ~/interests
-
-- **systems programming** — closer to the hardware.
-- **desktop software** — without shipping an entire browser.
-- **developer tools** — making development less painful.
-- **graphics & rendering** — making pixels move faster.
-- **open source** — software should be yours.
-
-### ~/philosophy
-
-```rust
-fn main() {
-    loop {
-        build();
-        benchmark();
-        optimize();
-        ship();
-    }
-}
-```
-
-### ~/activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=emiralisevik&show_icons=true&hide_border=true&bg_color=00000000&title_color=E57324&icon_color=E57324&text_color=888888" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emiralisevik&layout=compact&hide_border=true&bg_color=00000000&title_color=E57324&text_color=888888" width="39%" />
+<img src="https://ghstats.dev/api/mini?username=emiralisevik&metric=stars&color=DEA584&style=flat-square"/>
+<img src="https://ghstats.dev/api/mini?username=emiralisevik&metric=repos&color=DEA584&style=flat-square"/>
+<img src="https://ghstats.dev/api/mini?username=emiralisevik&metric=followers&color=DEA584&style=flat-square"/>
 
 </div>
 
 ---
 
+### 01 / ABOUT
+
+developer with an interest in systems programming,
+lightweight applications and unconventional software.
+
+mostly building things in rust.
+
+- performance over unnecessary abstraction.
+- native over bloated.
+- simplicity over complexity.
+- open source over locked ecosystems.
+
+### 02 / TELEMETRY
+
 <div align="center">
 
-<sub>less abstraction. more intention.</sub>
+<img width="49%" src="https://ghstats.dev/api/card?username=emiralisevik&alltime=true&bg=0D1117&text=C9D1D9&title_color=DEA584&icon_color=DEA584&border_color=30363D&custom_title=Overview"/>
+<img width="49%" src="https://ghstats.dev/api/langs?username=emiralisevik&layout=donut&bg=0D1117&text=C9D1D9&title_color=DEA584&border_color=30363D"/>
 
-<br />
+</div>
 
-[repositories](https://github.com/emiralisevik?tab=repositories) · [follow](https://github.com/emiralisevik)
+### 03 / PROJECTS
+
+<div align="center">
+
+<a href="https://github.com/emiralisevik?tab=repositories">
+  <img src="https://gh-stats-xcards.fly.dev/stats/emiralisevik?card=github&theme=dark&show_avatar=false&bg_color=0D1117&title_color=DEA584&accent_color=DEA584&border_color=30363D"/>
+</a>
+
+[Explore all repositories →](https://github.com/emiralisevik?tab=repositories)
+
+</div>
+
+### 04 / ACTIVITY
+
+<div align="center">
+
+<img width="95%" src="https://ghstats.dev/api/sparkline?username=emiralisevik&days=90&width=800&height=180&line_color=DEA584&bg=0D1117&border_color=30363D&title=Contribution%20Activity"/>
+
+</div>
+
+---
+
+<div align="center">
+
+`build. benchmark. optimize. repeat.`
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=emiralisevik&color=DEA584&style=flat-square&label=PROFILE+VIEWS"/>
+
+<sub>less bloat, more software.</sub>
 
 </div>
